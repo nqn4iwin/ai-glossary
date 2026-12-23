@@ -7,3 +7,5 @@ __pycache__/
 /docs/TODO.md
 /dist/
 /.wrangler/
+/training/data/
+/training/models/
