@@ -24,6 +24,18 @@ python -m venv .venv
 
 브라우저에서 http://127.0.0.1:8000 에 접속한다.
 
+## Cloudflare 배포
+
+현재 공개 사이트는 `build.py`에서 FastAPI의 페이지 렌더링 로직을 사용해 완성된 HTML을 `dist/`에 생성하고 Cloudflare Workers Static Assets로 제공한다. 검색 기능을 추가할 때 Python Workers 실행 환경을 연결할 예정이다.
+
+Cloudflare Workers 프로젝트 `ai-glossary`를 GitHub `main` 브랜치에 연결하고 Deploy command를 `npx wrangler deploy`로 지정한다. `wrangler.jsonc`가 Python 의존성 설치 및 HTML 빌드를 실행한다. Build command는 비워 둔다.
+
+로컬에서 배포용 파일을 확인하려면 가상환경에 의존성을 설치한 뒤 다음 명령을 실행한다.
+
+```powershell
+.venv\Scripts\python build.py
+```
+
 ## 구성
 
 - `main.py`: FastAPI 애플리케이션

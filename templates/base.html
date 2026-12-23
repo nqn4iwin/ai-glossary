@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% block title %}AI Glossary{% endblock %}</title>
-    <link rel="stylesheet" href="{{ url_for('static', path='style.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', path='light.css') }}" media="(prefers-color-scheme: light)">
-    <link rel="stylesheet" href="{{ url_for('static', path='dark.css') }}" media="(prefers-color-scheme: dark)">
+    <link rel="stylesheet" href="{{ url_for('static', path='style.css').path }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='light.css').path }}" media="(prefers-color-scheme: light)">
+    <link rel="stylesheet" href="{{ url_for('static', path='dark.css').path }}" media="(prefers-color-scheme: dark)">
 </head>
 <body>
     <header><a href="/">AI Glossary</a></header>

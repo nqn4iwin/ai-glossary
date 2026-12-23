@@ -1,0 +1,11 @@
+{
+    "name": "ai-glossary",
+    "compatibility_date": "2026-12-23",
+    "build": {
+        "command": "python -m pip install -r requirements.txt && python build.py"
+    },
+    "assets": {
+        "directory": "./dist",
+        "html_handling": "auto-trailing-slash"
+    }
+}
