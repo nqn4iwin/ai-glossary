@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>AI Glossary</h1>
+<p>AI 용어의 정의와 이름의 유래.</p>
+<ul>
+    {% for term in terms %}
+    <li><a href="{{ url_for('term_page', term=term) }}">{{ term | capitalize }}</a></li>
+    {% endfor %}
+</ul>
+{% endblock %}
